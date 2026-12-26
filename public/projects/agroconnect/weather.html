@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroConnect - Weather</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-xl navbar-dark agro-nav sticky-top"><div class="container"><a class="navbar-brand" href="index.html">🌾 AgroConnect</a><button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle menu"><span class="navbar-toggler-icon"></span></button><div class="collapse navbar-collapse" id="navbarNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li><li class="nav-item"><a class="nav-link" href="crops.html">Crops</a></li><li class="nav-item"><a class="nav-link" href="fertilizer.html">Fertilizer</a></li><li class="nav-item"><a class="nav-link" href="irrigation.html">Irrigation</a></li><li class="nav-item"><a class="nav-link" href="calendar.html">Calendar</a></li><li class="nav-item"><a class="nav-link active" href="weather.html">Weather</a></li><li class="nav-item"><a class="nav-link" href="market.html">Market</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li></ul><button type="button" class="btn btn-outline-light btn-sm ms-xl-2 mt-2 mt-xl-0" id="darkModeToggle">🌙 Dark</button></div></div></nav>
+    <section class="page-header">
+        <div class="container text-center">
+            <h1>🌦️ Weather Information</h1>
+            <p>Check weather conditions for farming</p>
+        </div>
+    </section>
+    <section class="py-5">
+        <div class="container">
+            <form id="weatherSearchForm" class="row g-2 justify-content-center mb-4">
+                <div class="col-md-6">
+                    <label for="weatherLocation" class="visually-hidden">Location</label>
+                    <input type="search" id="weatherLocation" class="form-control form-control-lg"
+                        placeholder="Search weather by city or location" autocomplete="off" required>
+                </div>
+                <div class="col-md-auto">
+                    <button type="submit" class="btn btn-success btn-lg w-100">Check Weather</button>
+                </div>
+            </form>
+            <div id="weatherMessage" class="mb-3" aria-live="polite"></div>
+            <div class="weather-card">
+                <div class="text-center">
+                    <div class="weather-icon">☀️</div>
+                    <h2 id="weatherCity">Punjab</h2>
+                    <h1 id="temperature">28°C</h1>
+                    <p id="condition">Sunny</p>
+                </div>
+                <div class="row text-center mt-4">
+                    <div class="col-md-4">
+                        <div class="weather-detail">💧<h5>Humidity</h5>
+                            <p>60%</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="weather-detail">💨<h5>Wind Speed</h5>
+                            <p>12 km/h</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="weather-detail">🌡️<h5>Feels Like</h5>
+                            <p>30°C</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="alert alert-success mt-4"><strong>Farming Tip:</strong> Suitable weather conditions can help
+                farmers plan irrigation and field activities.</div>
+        </div>
+    </section>
+    <footer class="site-footer"><div class="container d-flex flex-wrap justify-content-between gap-3"><div><strong>🌾 AgroConnect</strong><p>Crop, weather and mandi guidance for farmers.</p></div><div><a href="crops.html">Crops</a><a href="weather.html">Weather</a><a href="market.html">Market</a><a href="contact.html">Contact</a></div><small class="w-100">Mandi prices are sample records for demonstration. © 2026 AgroConnect</small></div></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/bom.js"></script>
+</body>
+
+</html>
